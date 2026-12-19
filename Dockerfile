@@ -1,6 +1,6 @@
 # build container in python base image
 
-FROM python:3.13.11-slim-trixie
+FROM python:3.14.10-slim-trixie
 
 ENV PYTHONDONTWRITEBYTECODE=1
 ENV PYTHONUNBUFFERED=1
